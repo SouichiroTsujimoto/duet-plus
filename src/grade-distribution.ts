@@ -138,7 +138,6 @@ function appendAverage(gpaSum: number, subjectCounter: number) {
     summary.innerHTML = summary.innerHTML + "<br />(受講した科目全体の平均GPA: " + gpaAveAll.toFixed(2) + ")";
 }
 
-// DUETの成績ページに情報追加
 export function addGradeDistributionToDUET() {
     const topicPath = document.querySelector("#header #topic_path a");
     if (topicPath?.textContent?.trim() !== "成績確認") {
